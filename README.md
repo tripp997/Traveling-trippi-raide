@@ -1,2 +1,2 @@
-# Traveling-trippi-raide
+# trippi-raide
 Temple travels public Happy New 
